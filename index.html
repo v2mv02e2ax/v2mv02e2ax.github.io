@@ -86,9 +86,56 @@
 					 <p><font color="#660000"><u>◆2026.11.28</font></u></br>
 							&nbsp;教育・アウトリーチ用の教材として作成した「<a href="https://v2mv02e2ax.github.io/massively/research.html#multipole_card" target="_blank"><font color="blue">多極子カードゲーム</font></a>」が、<a href="https://ss.scphys.kyoto-u.ac.jp/multipole-kotai/" target="_blank"><font color="blue">Webブラウザ上</font></a>で遊べるようになりました！（スマホでも遊べます）固体量子さんによる解説動画は<a href="https://www.youtube.com/watch?v=qtVrOWEPv54" target="_blank"><font color="blue">こちら</font></a>。
 
-					 <a href="https://ss.scphys.kyoto-u.ac.jp/multipole-kotai/"><div class="css_overflow-y_auto" style="text-align: center">
-								<img src="images/multipole_card_game_online.png" width="550">
-							</div></a>
+					 <!-- スマホでは横スクロール -->
+<div style="
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+">
+
+  <!-- 画像＋動画 -->
+  <div style="
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: max-content;
+    min-width: 100%;
+    justify-content: center;
+  ">
+
+    <!-- 画像 -->
+    <div>
+      <img
+        src="images/multipole_card_game_online.png"
+        style="
+          height: 270px;
+          width: auto;
+          object-fit: contain;
+          display: block;
+          max-width: none;
+        "
+      >
+    </div>
+
+    <!-- YouTube -->
+    <div>
+      <iframe
+        width="450"
+        height="270"
+        src="https://www.youtube.com/embed/qtVrOWEPv54"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen
+        style="
+          display: block;
+          max-width: none;
+        "
+      ></iframe>
+    </div>
+
+  </div>
+
+</div>
 					</p>
 					 
 					 <p><font color="#660000"><u>◆2026.10.06</font></u></br>
